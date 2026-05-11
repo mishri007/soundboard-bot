@@ -115,7 +115,7 @@ async function registerCommands() {
   try {
     console.log('⏳ جاري تسجيل الأوامر...');
     await rest.put(
-      Routes.applicationCommands('1503166651712143511'),
+      Routes.applicationCommands(process.env.CLIENT_ID),
       { body: commands }
     );
     console.log('✅ تم تسجيل الأوامر بنجاح!');
